@@ -54,11 +54,46 @@
 
 <table>
   <tr>
-    <td width="100%" valign="top">
+    <td width="50%" valign="top">
       <strong><a href="https://thiduamomoi.ai.studio/momoid2/">Thi đua HMB Miền Nam</a></strong><br>
-      Ứng dụng web theo dõi và tổng hợp chương trình thi đua mở mới điểm bán Đợt 2 cho đội ngũ kinh doanh HMB Miền Nam.<br><br>
+      Ứng dụng web theo dõi tiến độ mở mới điểm bán Đợt 2 theo thời gian thực cho đội ngũ kinh doanh HMB Miền Nam.<br><br>
       <a href="https://thiduamomoi.ai.studio/momoid2/">
         <img src="./assets/btn-open-app.svg" alt="Mở ứng dụng Thi đua HMB Miền Nam" height="32">
+      </a>
+      &nbsp;
+      <a href="https://github.com/cuongtq95/HMB-Mien-Nam">
+        <img src="https://img.shields.io/badge/GitHub-Mã%20nguồn-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Mã nguồn HMB Miền Nam" height="24">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/cuongtq95/pdf-to-image-cuongtq">Pdf To Image CuongTQ</a></strong><br>
+      Bộ cài đặt gọn nhẹ trên Windows thêm mục <strong>Xuất PDF ra ảnh</strong> vào menu chuột phải của tệp PDF (PNG/JPG, 200 &amp; 300 DPI).<br><br>
+      <a href="https://github.com/cuongtq95/pdf-to-image-cuongtq/releases/latest">
+        <img src="https://img.shields.io/badge/Releases-Tải%20bộ%20cài-0D9488?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Tải Pdf To Image CuongTQ" height="24">
+      </a>
+      &nbsp;
+      <a href="https://github.com/cuongtq95/pdf-to-image-cuongtq">
+        <img src="https://img.shields.io/badge/GitHub-Mã%20nguồn-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Mã nguồn Pdf To Image CuongTQ" height="24">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/cuongtq95/quick-translate-cuongtq">Quick Translate CuongTQ</a></strong><br>
+      Tiện ích mở rộng Chromium dịch nhanh: nhấn <code>Alt + A</code> dịch toàn trang, bôi đen văn bản để dịch tại chỗ.<br><br>
+      <a href="https://github.com/cuongtq95/quick-translate-cuongtq">
+        <img src="https://img.shields.io/badge/GitHub-Mã%20nguồn-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Mã nguồn Quick Translate CuongTQ" height="24">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/cuongtq95/zadark-mod-cuongtq">ZaDark Mod CuongTQ</a></strong><br>
+      Bản mở rộng cá nhân cho Zalo PC phát triển từ ZaDark: Dark Mode, xem tin nhắn &amp; ảnh/video đã thu hồi, thông báo tùy chỉnh.<br><br>
+      <a href="https://github.com/cuongtq95/zadark-mod-cuongtq/releases/latest">
+        <img src="https://img.shields.io/badge/Releases-Tải%20bộ%20cài-0068FF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Tải ZaDark Mod CuongTQ" height="24">
+      </a>
+      &nbsp;
+      <a href="https://github.com/cuongtq95/zadark-mod-cuongtq">
+        <img src="https://img.shields.io/badge/GitHub-Mã%20nguồn-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Mã nguồn ZaDark Mod CuongTQ" height="24">
       </a>
     </td>
   </tr>
