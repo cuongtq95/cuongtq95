@@ -1,0 +1,25 @@
+name: Project checks
+on:
+  push:
+    branches: [main, ci/project-checks]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Validate README assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          files = re.findall(r'assets/[\w./-]+', Path('README.md').read_text())
+          assert files and all(Path(f).is_file() for f in files), files
+          PY
